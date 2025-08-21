@@ -1,0 +1,134 @@
+[
+    {
+        "name": "Apples",
+        "type": "fruit",
+        "quantity": 20000,
+        "unit": "g"
+    },
+    {
+        "name": "Pears",
+        "type": "fruit",
+        "quantity": 3500,
+        "unit": "g"
+    },
+    {
+        "name": "Melons",
+        "type": "fruit",
+        "quantity": 120000,
+        "unit": "g"
+    },
+    {
+        "name": "Berries",
+        "type": "fruit",
+        "quantity": 10000,
+        "unit": "g"
+    },
+    {
+        "name": "Bananas",
+        "type": "fruit",
+        "quantity": 100000,
+        "unit": "g"
+    },
+    {
+        "name": "Oranges",
+        "type": "fruit",
+        "quantity": 24000,
+        "unit": "g"
+    },
+    {
+        "name": "Avocado",
+        "type": "fruit",
+        "quantity": 10000,
+        "unit": "g"
+    },
+    {
+        "name": "Lettuce",
+        "type": "fruit",
+        "quantity": 20830,
+        "unit": "g"
+    },
+    {
+        "name": "Kiwi",
+        "type": "fruit",
+        "quantity": 10000,
+        "unit": "g"
+    },
+    {
+        "name": "Kumquat",
+        "type": "fruit",
+        "quantity": 90000,
+        "unit": "g"
+    },
+    {
+        "name": "Apple",
+        "type": "fruit",
+        "quantity": 150,
+        "unit": "g"
+    },
+    {
+        "name": "Banana",
+        "type": "fruit",
+        "quantity": 120,
+        "unit": "g"
+    },
+    {
+        "name": "Carrot",
+        "type": "vegetable",
+        "quantity": 10922,
+        "unit": "g"
+    },
+    {
+        "name": "Beans",
+        "type": "vegetable",
+        "quantity": 65000,
+        "unit": "g"
+    },
+    {
+        "name": "Beetroot",
+        "type": "vegetable",
+        "quantity": 950,
+        "unit": "g"
+    },
+    {
+        "name": "Broccoli",
+        "type": "vegetable",
+        "quantity": 3000,
+        "unit": "g"
+    },
+    {
+        "name": "Tomatoes",
+        "type": "vegetable",
+        "quantity": 5000,
+        "unit": "g"
+    },
+    {
+        "name": "Celery",
+        "type": "vegetable",
+        "quantity": 20000,
+        "unit": "g"
+    },
+    {
+        "name": "Cabbage",
+        "type": "vegetable",
+        "quantity": 500000,
+        "unit": "g"
+    },
+    {
+        "name": "Onion",
+        "type": "vegetable",
+        "quantity": 50000,
+        "unit": "g"
+    },
+    {
+        "name": "Cucumber",
+        "type": "vegetable",
+        "quantity": 8000,
+        "unit": "g"
+    },
+    {
+        "name": "Pepper",
+        "type": "vegetable",
+        "quantity": 150000,
+        "unit": "g"
+    }
+]
